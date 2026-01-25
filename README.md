@@ -91,7 +91,7 @@ https://huggingface.co/spaces/anower77/water-potability-model
 You can use the following sample inputs to test the deployed model:
 
 ### Test Case 1
-
+``` c++
 ph: 7.2
 Hardness: 204
 Solids: 18630
@@ -101,10 +101,10 @@ Conductivity: 425
 Organic Carbon: 10.3
 Trihalomethanes: 66
 Turbidity: 3.2
-
+```
 
 ### Test Case 2
-
+```c++
 ph: 5.4
 Hardness: 310
 Solids: 61200
@@ -114,7 +114,7 @@ Conductivity: 720
 Organic Carbon: 22.5
 Trihalomethanes: 98
 Turbidity: 6.9
-
+```
 
 Note: The model predictions are based on learned patterns from the dataset and may not always align with traditional chemical thresholds.
 
