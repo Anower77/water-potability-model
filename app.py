@@ -5,6 +5,8 @@ from sklearn.model_selection import train_test_split
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.impute import SimpleImputer
 
+import utils.transport
+import utils.session
 # Load and prepare data
 data = pd.read_csv('water_potability.csv')
 X = data.drop('Potability', axis=1)

@@ -2,3 +2,5 @@ venv/
 gradio_cache/
 .gradio/certificates/
 __pycache__/
+config.bat
+node_modules
