@@ -1,2 +1,4 @@
 venv/  
 gradio_cache/
+.gradio/certificates/
+__pycache__/
